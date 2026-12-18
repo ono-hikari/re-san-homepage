@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Re:San — Retro Japanese Kissaten & Night Cafe Bar in Higashi-Hemi-cho, Yokosuka. English menu available, takeout friendly."
+  />
+  <title>Re:San | Retro Japanese Kissaten &amp; Bar in Yokosuka</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ナビゲーション -->
+  <header class="top-nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-link">
+        <span class="brand-mark" aria-hidden="true">Re</span>
+        <span class="brand-text">
+          <strong>Re:San</strong>
+          <small id="navSub">YOKOSUKA KISSATEN</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#highlights" id="navHighlights">Highlights</a>
+        <a href="#day-night" id="navDayNight">Day &amp; Night</a>
+        <a href="#how-to-order" id="navOrder">How to Order</a>
+        <a href="#access" id="navAccess">Access</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-btn" id="langToggle" aria-label="Switch language">
+          <span class="lang-opt active" data-lang="en">EN</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-opt" data-lang="ja">JP</span>
+        </button>
+        <a
+          href="https://re-san-menu.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-menu-cta"
+          id="navMenuBtn"
+        >
+          Menu
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ヒーローセクション -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-eyebrow" id="heroEyebrow">
+            YOKOSUKA, KANAGAWA · ENGLISH MENU AVAILABLE
+          </p>
+          <h1 class="hero-title" id="heroTitle">
+            A Cozy Retro Japanese Kissaten by Day, Sizzling Cafe &amp; Bar by Night.
+          </h1>
+          <p class="hero-lead" id="heroLead">
+            Discover nostalgic Japanese café culture in Higashi-Hemi-cho, Yokosuka. From 5-color cream sodas, specialty No.13 coffee, and handmade pudding parfaits to sizzling iron-skillet plates, Yokosuka craft beer, and frozen cocktails.
+          </p>
+
+          <div class="hero-badges">
+            <span class="hero-badge" id="badgeEnglish">🌐 Full English Menu</span>
+            <span class="hero-badge" id="badgeStaffJa">🇯🇵 1-Tap Japanese Order Screen</span>
+            <span class="hero-badge" id="badgeTakeout">🥡 Takeout Friendly</span>
+          </div>
+
+          <div class="hero-cta-row">
+            <a
+              href="https://re-san-menu.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+              id="heroMenuCta"
+            >
+              Explore Full Menu (EN / JP) →
+            </a>
+            <a href="#access" class="btn btn-outline" id="heroMapCta">
+              📍 Location &amp; Access
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-collage" aria-label="Re:San signature dishes">
+          <figure class="collage-card collage-main">
+            <img src="images/cream-soda.jpg" alt="5-color retro cream sodas at Re:San" />
+            <figcaption id="capCreamSoda">5-Color Cream Soda · ¥680</figcaption>
+          </figure>
+          <figure class="collage-card collage-sub1">
+            <img src="images/pudding-parfait.jpg" alt="Classic custard pudding parfait" />
+            <figcaption id="capPudding">Pudding Parfait · ¥750</figcaption>
+          </figure>
+          <figure class="collage-card collage-sub2">
+            <img src="images/teppan-omurice.jpg" alt="Sizzling skillet omurice" />
+            <figcaption id="capSkillet">Skillet Omurice · ¥950</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 外国人のお客さまにも安心のポイント -->
+    <section class="welcome-strip" aria-label="Visitor friendly features">
+      <div class="container welcome-grid">
+        <article class="welcome-card">
+          <div class="welcome-icon" aria-hidden="true">📱</div>
+          <h2 id="feat1Title">Browse in English, Order in Japanese</h2>
+          <p id="feat1Desc">
+            Even if our staff doesn't speak English fluently, just tap items in our English mobile menu and press <strong>"Show in Japanese"</strong> to show your order clearly.
+          </p>
+        </article>
+        <article class="welcome-card">
+          <div class="welcome-icon" aria-hidden="true">☕</div>
+          <h2 id="feat2Title">Authentic Kissaten Classics</h2>
+          <p id="feat2Desc">
+            Try beloved Japanese café staples: Caravan &amp; Specialty No.13 coffee, NINA'S Paris teas, thick-cut toasts, fluffy omurice, and firm custard pudding.
+          </p>
+        </article>
+        <article class="welcome-card">
+          <div class="welcome-icon" aria-hidden="true">🥡</div>
+          <h2 id="feat3Title">Dine In or Takeout</h2>
+          <p id="feat3Desc">
+            Handmade pizzas, selected lunch plates (omurice, napolitan, pilaf), coffees, teas, and colorful cream sodas are available to go.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- シグネチャーメニュー（実写真ギャラリー） -->
+    <section class="section" id="highlights">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker" id="hlKicker">SIGNATURE MENU</p>
+          <h2 class="section-title" id="hlTitle">Guest Favorites at Re:San</h2>
+          <p class="section-sub" id="hlSub">
+            Real photos from our kitchen and café counter. Tap below to browse all 64 dishes &amp; drinks with prices.
+          </p>
+        </div>
+
+        <div class="showcase-grid" id="showcaseGrid"></div>
+
+        <div class="section-cta-center">
+          <a
+            href="https://re-san-menu.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+            id="hlMenuCta"
+          >
+            Open Interactive Mobile Menu (64 Items) →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 昼と夜の楽しみ方 -->
+    <section class="section section-tinted" id="day-night">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker" id="dnKicker">DAY &amp; NIGHT</p>
+          <h2 class="section-title" id="dnTitle">Two Atmospheres Under One Roof</h2>
+        </div>
+
+        <div class="split-cards">
+          <article class="atmosphere-card is-day">
+            <div class="atmo-media">
+              <img src="images/toast-hamegg.jpg" alt="Japanese kissaten toast and salad" />
+            </div>
+            <div class="atmo-body">
+              <span class="atmo-pill" id="dayPill">☀️ DAYTIME KISSATEN</span>
+              <h3 id="dayTitle">Coffee, Toasts, Lunch &amp; Parfaits</h3>
+              <p id="dayDesc">
+                Enjoy thick-cut butter, pizza, or choco-banana toasts, hearty lunch plates with salad (Omurice, Napolitan, Doria, Pilaf), Caravan &amp; No.13 coffee, and NINA'S Paris teas. Add a Drink Set for +¥250!
+              </p>
+              <ul class="atmo-list" id="dayList">
+                <li>Lunch &amp; Toast Plates (w/ Salad): ¥500–¥1,300</li>
+                <li>Upgrade Lunch to Large (+¥150) / Extra Large (+¥300)</li>
+                <li>Caravan Coffee ¥500 · Specialty No.13 ¥700</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="atmosphere-card is-night">
+            <div class="atmo-media">
+              <img src="images/benini.jpg" alt="Night cocktails at Re:San" />
+            </div>
+            <div class="atmo-body">
+              <span class="atmo-pill is-night" id="nightPill">🌙 EVENING &amp; BAR</span>
+              <h3 id="nightTitle">Sizzling Teppan Plates &amp; Yokosuka Drinks</h3>
+              <p id="nightDesc">
+                Unwind at night with hot cast-iron Teppan Omurice &amp; Napolitan, oven-baked Doria, local Yokosuka Craft Beer, Shochu, Hoppy, and house-made frozen &amp; dessert cocktails.
+              </p>
+              <ul class="atmo-list" id="nightList">
+                <li>Night Skillet &amp; Doria Menu: ¥850–¥1,400</li>
+                <li>Yokosuka Craft Beer (IPA / Gold / Weizen): ¥880</li>
+                <li>House Cocktails &amp; Frozen Drinks: ¥850–¥950</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 外国人向け 注文ガイド -->
+    <section class="section" id="how-to-order">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker" id="ordKicker">EASY ORDERING GUIDE</p>
+          <h2 class="section-title" id="ordTitle">Zero-Stress Ordering in 3 Steps</h2>
+          <p class="section-sub" id="ordSub">
+            No Japanese needed! Our smartphone menu translates your order into clear Japanese for our staff.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3 id="step1Title">Switch Menu to English</h3>
+            <p id="step1Desc">
+              Open our mobile menu and tap <strong>JP / EN</strong> at the top right to read every dish, drink, and set option in English.
+            </p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3 id="step2Title">Build Your Order Memo</h3>
+            <p id="step2Desc">
+              Tap items to choose Hot/Iced, portion size, dine-in or takeout, and add them to your <strong>Order Memo</strong>.
+            </p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3 id="step3Title">Tap "Show in Japanese"</h3>
+            <p id="step3Desc">
+              Inside your Order Memo, tap <strong>"Show in Japanese"</strong> and show your screen to our staff—easy and mistake-free!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- アクセス・店舗情報 -->
+    <section class="section section-tinted" id="access">
+      <div class="container access-grid">
+        <div class="access-info">
+          <p class="section-kicker" id="accKicker">VISIT US</p>
+          <h2 class="section-title" id="accTitle">Access &amp; Location</h2>
+          <p class="access-desc" id="accDesc">
+            Located in Higashi-Hemi-cho, Yokosuka. Whether you are exploring Yokosuka or looking for a quiet cup of coffee and retro Japanese comfort food, stop by anytime.
+          </p>
+
+          <div class="address-box">
+            <div class="address-row">
+              <span class="address-label" id="addrEnLabel">Address (English)</span>
+              <strong id="addrEnValue">2-82-2 Higashi-Hemi-cho, Yokosuka-shi, Kanagawa, Japan</strong>
+            </div>
+            <div class="address-row">
+              <span class="address-label" id="addrJaLabel">日本語住所（Show to Taxi Driver）</span>
+              <strong class="address-ja" id="addrJaValue">神奈川県横須賀市東逸見町2-82-2</strong>
+            </div>
+            <div class="address-actions">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E9%A0%88%E8%B3%80%E5%B8%82%E6%9D%B1%E9%80%B8%E8%A6%8B%E7%94%BA2-82-2"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+                id="openMapsBtn"
+              >
+                Open in Google Maps
+              </a>
+              <button type="button" class="btn btn-outline btn-sm" id="copyAddrBtn">
+                Copy Japanese Address
+              </button>
+            </div>
+          </div>
+
+          <div class="extra-meta" id="extraMeta"></div>
+        </div>
+
+        <div class="map-frame-wrap">
+          <iframe
+            title="Map to Re:San in Yokosuka"
+            id="mapIframe"
+            src="https://maps.google.com/maps?q=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E9%A0%88%E8%B3%80%E5%B8%82%E6%9D%B1%E9%80%B8%E8%A6%8B%E7%94%BA2-82-2&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- フッター -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Re:San</p>
+        <p class="footer-addr" id="footerAddr">2-82-2 Higashi-Hemi-cho, Yokosuka-shi, Kanagawa, Japan</p>
+      </div>
+      <div class="footer-links">
+        <a
+          href="https://re-san-menu.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          id="footerMenuLink"
+        >
+          Mobile Menu
+        </a>
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E9%A0%88%E8%B3%80%E5%B8%82%E6%9D%B1%E9%80%B8%E8%A6%8B%E7%94%BA2-82-2"
+          target="_blank"
+          rel="noopener noreferrer"
+          id="footerMapLink"
+        >
+          Google Maps
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="site-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
